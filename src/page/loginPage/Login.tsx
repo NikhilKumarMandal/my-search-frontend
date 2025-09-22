@@ -1,6 +1,6 @@
 import { GoogleLogin } from "@react-oauth/google";
 import { useMutation, useQuery } from "@tanstack/react-query";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { toast } from "sonner";
 import { login, self } from "../../http/api";
 import { useAuthStore } from "@/store/store";
@@ -100,6 +100,12 @@ const LoginPage = () => {
                             width="300"
                         />
                     </div>
+
+                    <span className="flex items-center justify-center">
+                        <Link to="/auth/sign-in" className="text-white">
+                            Don't have a account? click
+                        </Link>
+                    </span>
                 </div>
             </div>
         </div>
