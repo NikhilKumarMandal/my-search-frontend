@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button"
 import { ArrowRight, Code, Zap, Shield } from "lucide-react"
+import { Link } from "react-router-dom"
 
 export function HeroSection() {
     return (
@@ -15,17 +16,23 @@ export function HeroSection() {
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-                        <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 text-lg">
-                            Start Free Trial
-                            <ArrowRight className="ml-2 h-5 w-5" />
-                        </Button>
-                        <Button
-                            variant="outline"
-                            size="lg"
-                            className="border-gray-300 text-gray-700 hover:bg-gray-50 px-8 py-3 text-lg bg-transparent"
-                        >
-                            View Documentation
-                        </Button>
+                        <Link to={"/"}>
+                            <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 text-lg">
+                                Start Free Trial
+                                <ArrowRight className="ml-2 h-5 w-5" />
+                            </Button>
+                        </Link>
+
+                        <Link to={"/docs"}>
+                            <Button
+                                variant="outline"
+                                size="lg"
+                                className="border-gray-300 text-gray-700 hover:bg-gray-50 px-8 py-3 text-lg bg-transparent"
+                            >
+                                View Documentation
+                            </Button>
+                        </Link>
+
                     </div>
 
                     <div className="bg-blue-50 border border-blue-200 rounded-lg p-6 max-w-md mx-auto">
